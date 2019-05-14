@@ -11,7 +11,7 @@
 - Save your [git-remote-dropbox token](https://github.com/anishathalye/git-remote-dropbox#setup) in the correct location
 
 ## Notes
-For the sake of simplicity, in this example walkthrough, it is supposed that the repository' HEAD will be stored in a folder named `git-private`. It can help reduce clutter (when used privately) to keep all HEAD repositories in the same location.
+For the sake of simplicity, in this example walkthrough, it is supposed that the repository data will be stored in a folder named `git-private`. It can help reduce clutter to keep all repositories in the same directory.
 
 ## Creating a repository
 
